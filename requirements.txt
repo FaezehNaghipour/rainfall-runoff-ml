@@ -1,0 +1,7 @@
+Libraries Used
+
+- Python
+- pandas
+- numpy
+- matplotlib
+- scikit-learn
